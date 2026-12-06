@@ -1,37 +1,33 @@
-# Ferrán Ortega (Nomoro)
-**Estudiante de Ing. en Sistemas Computacionales | Entusiasta de Seguridad Ofensiva**
+# Ferrán Ortega
 
+Ciberseguridad ofensiva. Estudio Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de La Paz. Hago herramientas propias para no depender de las de terceros, y las publico cuando ya están listas.
 
----
+El portafolio está en [notnomoro.github.io](https://notnomoro.github.io).
 
-## 👨‍💻 Sobre Mí
-Actualmente estudio la carrera en el Instituto Tecnológico de La Paz. Mi enfoque principal está en aprender ciberseguridad, entender cómo funciona toda la infraestructura web y aprender a romperla; desarrollar mis propias herramientas para automatizar el proceso y no depender de herramientas de terceros.
+## Lenguajes
 
-Cuando no estoy programando, estoy haciendo pentesting.
+C, C#, Python, Rust, Go y JavaScript.
 
----
+## Tecnologías
 
-## 🛠️ Lo que estoy aprendiendo y usando
-
-* **Lenguajes:** Python (mi enfoque principal), C#, Go y algo de desarrollo web (HTML/CSS/JS).
-* **Seguridad & Práctica:** Resolviendo máquinas y laboratorios en Hack The Box, TryHackMe y PortSwigger. Documento los laboratorios que resuelvo y le enseño a otras personas lo que voy aprendiendo.
-* **Entorno de trabajo:** Uso Linux (Parrot OS) y Windows.
-
----
+Selenium, SQLite, HTML, CSS, Manifest V3, Docker y Astro. El entorno de trabajo es Linux (Parrot OS) y Windows.
 
 ## Proyectos
 
-* **[YouTube Clean](https://github.com/notnomoro/youtube-clean)** — Extensión para Chrome, Edge y Firefox. Quita anuncios de YouTube, esconde Shorts y añade un modo enfoque.
-* **[Teams Scraper](https://github.com/notnomoro/teams-scraper)** — Herramienta de Python y Selenium que lee el Microsoft Teams de clase: tareas, archivos, notas y publicaciones. Se queda en tu máquina y no entrega trabajos. La guía, en español e inglés, está en [teams-scraper-wiki](https://notnomoro.github.io/teams-scraper-wiki/).
+* **[phpwn](https://github.com/notnomoro/phpwn)** — Prueba de concepto en Python (php2shell) para un red team con alcance cerrado, para que un blue team estudie la misma clase de fallo en un laboratorio, y para un aula. Si el objetivo no tiene la condición vulnerable, se detiene. No fuerza credenciales, no toca bases de datos y no cambia la configuración. El alcance y los límites están en el repositorio. La ficha del portafolio está en [notnomoro.github.io/projects/phpwn](https://notnomoro.github.io/projects/phpwn).
+* **[Teams Scraper](https://github.com/notnomoro/teams-scraper)** — Python y Selenium. Lee el Microsoft Teams de clase: tareas, archivos, notas y publicaciones. Se queda en la máquina y no entrega trabajos. La guía, en español e inglés, está en [teams-scraper-wiki](https://notnomoro.github.io/teams-scraper-wiki/).
+* **[YouTube Clean](https://github.com/notnomoro/youtube-clean)** — Extensión Manifest V3 para Chrome, Edge, Brave, Opera y Firefox. Quita anuncios, esconde Shorts y añade un modo enfoque. No tiene servidor ni analítica.
 
----
+## Práctica
 
-## 🔗 Perfiles y Contacto
-Si quieres ver mi progreso en laboratorios o contactarme:
+Resuelvo laboratorios en Hack The Box, TryHackMe y PortSwigger, y documento lo que voy aprendiendo.
 
 * [Hack The Box](https://app.hackthebox.com/users/4027818)
 * [TryHackMe](https://tryhackme.com/p/nomoro)
 * [HackerOne](https://hackerone.com/nomoro)
-* [Canal de Youtube](https://www.youtube.com/@notnomoro)
-* [X (Twitter)](https://x.com/nomorooo/)
-* [Correo de Contacto](mailto:contact.refutable883@slmail.me)
+
+## Contacto
+
+* [YouTube](https://www.youtube.com/@notnomoro)
+* [X](https://x.com/nomorooo/)
+* [Correo](mailto:contact.refutable883@slmail.me)
