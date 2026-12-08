@@ -2,6 +2,10 @@
   <img src="assets/profile-banner.png" alt="Ferrán Ortega. Ciberseguridad ofensiva. phpwn, Teams Scraper y Plano." width="100%">
 </a>
 
+<a href="https://notnomoro.github.io/blog/">
+  <img src="assets/blog-button.svg" alt="Blog: bug bounty, pentest, Hack The Box y privacidad." width="100%">
+</a>
+
 # Ferrán Ortega
 
 Ciberseguridad ofensiva. Estudio Ingeniería en Sistemas Computacionales en el Instituto Tecnológico de La Paz. Hago herramientas propias y las publico cuando ya están listas.
